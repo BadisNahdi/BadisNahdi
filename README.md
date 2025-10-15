@@ -35,5 +35,5 @@ My focus lies at the intersection of software design, system automation, and dev
 
 <p align="left">
 📧 Email: <a href="mailto:badisnahdi7@gmail.com">badisnahdi7@gmail.com</a>  
-💼 LinkedIn: <a href="https://www.linkedin.com/in/badis-nahdi-9a4906265/">badis-nahdi-9a4906265</a>
+💼 LinkedIn: <a href="https://www.linkedin.com/in/badis-nahdi-9a4906265/">Badis Nahdi</a>
 </p>
